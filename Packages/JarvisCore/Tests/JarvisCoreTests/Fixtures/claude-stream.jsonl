@@ -1,0 +1,5 @@
+{"type":"system","subtype":"init","cwd":"/tmp/demo","session_id":"sess_abc123","tools":["Bash","Read"],"model":"claude-opus-4","permissionMode":"default"}
+{"type":"assistant","message":{"id":"msg_1","type":"message","role":"assistant","model":"claude-opus-4","content":[{"type":"tool_use","id":"toolu_1","name":"Bash","input":{"command":"echo hello"}}]},"session_id":"sess_abc123"}
+{"type":"user","message":{"role":"user","content":[{"type":"tool_result","tool_use_id":"toolu_1","content":"hello"}]},"session_id":"sess_abc123"}
+{"type":"assistant","message":{"id":"msg_2","type":"message","role":"assistant","model":"claude-opus-4","content":[{"type":"text","text":"Created hello.swift"}]},"session_id":"sess_abc123"}
+{"type":"result","subtype":"success","session_id":"sess_abc123","is_error":false,"result":"Created hello.swift","duration_ms":1500}

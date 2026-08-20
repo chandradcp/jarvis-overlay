@@ -1,0 +1,623 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07E7F32B3857ED215DE59FBE /* JarvisCore in Frameworks */ = {isa = PBXBuildFile; productRef = 81E4D0248D6E71B6C859B037 /* JarvisCore */; };
+		0C99BCA0C0800995C497C3A3 /* DiagnosticPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC5667992FB5E0D857B2086D /* DiagnosticPanel.swift */; };
+		17EC97376B91EA12C03BBE1E /* UtilityWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0CC632EB2246BB9DFFC398B /* UtilityWindow.swift */; };
+		18CDCC4155A2604BC4D67147 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 467AE2D19D58325D227E2F89 /* Assets.xcassets */; };
+		1E1213E92B37BB4ED4264A8D /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E05C4042F84E7F7340E0C61 /* main.swift */; };
+		2588395D64C342CDF8A31657 /* OverlayController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF0725933D4CA0D2FA47327D /* OverlayController.swift */; };
+		34347B9AAA6C355438F9DB21 /* Predictor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A72673AA4222EBA7EFDE149 /* Predictor.swift */; };
+		49570EFEC277EBAE523B02E2 /* PermissionOnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32259B8FC4BD9C00EF1F8C7C /* PermissionOnboardingView.swift */; };
+		4A4B794BDD4C7B36742CEE40 /* FrontmostAppTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7841BA3B5D84BB3B9E9AA02 /* FrontmostAppTracker.swift */; };
+		526BDF4D6BC5714809B2E937 /* JarvisApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90D238B5CF4BD07EB47F84F0 /* JarvisApp.swift */; };
+		570E971253DF6B09AF17CAB5 /* Dictation.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4DDB610AA3E69A23BB10A8F /* Dictation.swift */; };
+		6276A8AE86774BDFB9AF9219 /* Autocorrect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F1CDD0FEE513118D31D28F7 /* Autocorrect.swift */; };
+		670C6F4F51F07C2AB4DF6DC9 /* HotkeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1755FFEF8BD6C0691340714 /* HotkeyManager.swift */; };
+		6A69DB31DA33A0F008F02606 /* ChatColumnView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AB0E4096354B99A3CA22D28 /* ChatColumnView.swift */; };
+		6BD695B5D7377BFB38CF3A31 /* ComposerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 114971B4FB0567BCBB1C179A /* ComposerView.swift */; };
+		6BD83A932F5E08F79D8624AE /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE433D3EA9450DC75F58F765 /* AppSettings.swift */; };
+		8C0D40380B4F75D26B0164EC /* RingLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = F89DCFA8897578AA5327220E /* RingLog.swift */; };
+		9089BF9236DE56D2669F673F /* WakeWord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64EF69E788D48EF816C39352 /* WakeWord.swift */; };
+		934BB5EF7F07A8AC49A29098 /* AXAppDriver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1696600BBF1B09D2E6DF9C4C /* AXAppDriver.swift */; };
+		A99F55EC37FC632E5515D409 /* SpeechOutput.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3B55DAB3E6E5E8135E869FE /* SpeechOutput.swift */; };
+		B192E4E30E1E8914E1B3A0AD /* OverlayState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ADDB07FB610CA59864DFE4E /* OverlayState.swift */; };
+		B2D2773CCED74A0E1DE187BC /* ConversationMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4351FEEB8E25710BDAD98ED2 /* ConversationMode.swift */; };
+		BAD3ACE0D24977B04B675D57 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20079F70F6879812FE2B4B9 /* Theme.swift */; };
+		CBEFA2C4FA80F5F663CE31BD /* ScreenDriver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F6FC9B26323AADD0A6C363A /* ScreenDriver.swift */; };
+		DB7800734578396AA72EADAF /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F588561BC4F69D39E71AE4A /* SettingsView.swift */; };
+		DB97D0E2001A40D117B10CBF /* PermissionStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB8532A466860FD1773EE74B /* PermissionStatus.swift */; };
+		EB19F5BC50E5B365ABA3A442 /* OverlayPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45DFB9D24201F2767E3FA40E /* OverlayPanel.swift */; };
+		F64896882327146D26B5F8E8 /* Ghostwriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F9519AA5AA7ECBDAB12A1A4 /* Ghostwriter.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		094B84F27D1382811B2063EC /* JarvisCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = JarvisCore; path = Packages/JarvisCore; sourceTree = SOURCE_ROOT; };
+		0AB0E4096354B99A3CA22D28 /* ChatColumnView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatColumnView.swift; sourceTree = "<group>"; };
+		114971B4FB0567BCBB1C179A /* ComposerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposerView.swift; sourceTree = "<group>"; };
+		1696600BBF1B09D2E6DF9C4C /* AXAppDriver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AXAppDriver.swift; sourceTree = "<group>"; };
+		1F588561BC4F69D39E71AE4A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		2ADDB07FB610CA59864DFE4E /* OverlayState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayState.swift; sourceTree = "<group>"; };
+		2F1CDD0FEE513118D31D28F7 /* Autocorrect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Autocorrect.swift; sourceTree = "<group>"; };
+		32259B8FC4BD9C00EF1F8C7C /* PermissionOnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionOnboardingView.swift; sourceTree = "<group>"; };
+		3F6FC9B26323AADD0A6C363A /* ScreenDriver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenDriver.swift; sourceTree = "<group>"; };
+		4351FEEB8E25710BDAD98ED2 /* ConversationMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationMode.swift; sourceTree = "<group>"; };
+		45DFB9D24201F2767E3FA40E /* OverlayPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayPanel.swift; sourceTree = "<group>"; };
+		467AE2D19D58325D227E2F89 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4E05C4042F84E7F7340E0C61 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		5A72673AA4222EBA7EFDE149 /* Predictor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Predictor.swift; sourceTree = "<group>"; };
+		5F9519AA5AA7ECBDAB12A1A4 /* Ghostwriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ghostwriter.swift; sourceTree = "<group>"; };
+		64EF69E788D48EF816C39352 /* WakeWord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeWord.swift; sourceTree = "<group>"; };
+		7539F416643AFE9D60F6310E /* JarvisAXSpike */ = {isa = PBXFileReference; includeInIndex = 0; path = JarvisAXSpike; sourceTree = BUILT_PRODUCTS_DIR; };
+		84F9E116C9D5919E1E3BEE69 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		8FF3529B3D0A5DD2F5F28126 /* Jarvis.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Jarvis.entitlements; sourceTree = "<group>"; };
+		90D238B5CF4BD07EB47F84F0 /* JarvisApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JarvisApp.swift; sourceTree = "<group>"; };
+		A0CC632EB2246BB9DFFC398B /* UtilityWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UtilityWindow.swift; sourceTree = "<group>"; };
+		C4DDB610AA3E69A23BB10A8F /* Dictation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dictation.swift; sourceTree = "<group>"; };
+		CC5667992FB5E0D857B2086D /* DiagnosticPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticPanel.swift; sourceTree = "<group>"; };
+		DB8532A466860FD1773EE74B /* PermissionStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionStatus.swift; sourceTree = "<group>"; };
+		E1755FFEF8BD6C0691340714 /* HotkeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyManager.swift; sourceTree = "<group>"; };
+		E20079F70F6879812FE2B4B9 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		E3B55DAB3E6E5E8135E869FE /* SpeechOutput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechOutput.swift; sourceTree = "<group>"; };
+		E7841BA3B5D84BB3B9E9AA02 /* FrontmostAppTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrontmostAppTracker.swift; sourceTree = "<group>"; };
+		EE433D3EA9450DC75F58F765 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		EF0725933D4CA0D2FA47327D /* OverlayController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayController.swift; sourceTree = "<group>"; };
+		F2EA89B09E63D9954B6EA5A4 /* Jarvis.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Jarvis.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F89DCFA8897578AA5327220E /* RingLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingLog.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		886D43D159942AB5C149B33B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07E7F32B3857ED215DE59FBE /* JarvisCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0AF6C11EE525B1FE7B68EFE4 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				32259B8FC4BD9C00EF1F8C7C /* PermissionOnboardingView.swift */,
+				DB8532A466860FD1773EE74B /* PermissionStatus.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		146263771AC556A87FAB63A6 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				467AE2D19D58325D227E2F89 /* Assets.xcassets */,
+				84F9E116C9D5919E1E3BEE69 /* Info.plist */,
+				8FF3529B3D0A5DD2F5F28126 /* Jarvis.entitlements */,
+				90D238B5CF4BD07EB47F84F0 /* JarvisApp.swift */,
+				E20079F70F6879812FE2B4B9 /* Theme.swift */,
+				5D630E9F1E4B783369803A4B /* Diagnostics */,
+				635B3B669374F8979DEFA3CB /* Drivers */,
+				0AF6C11EE525B1FE7B68EFE4 /* Onboarding */,
+				37CD933B344648519F8ECFF6 /* Overlay */,
+				8744575CF9C350619AB4A892 /* Settings */,
+				79C43151B5892EF421791584 /* TextIntel */,
+				BB5926219D1C87B282AAC541 /* Voice */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		37CD933B344648519F8ECFF6 /* Overlay */ = {
+			isa = PBXGroup;
+			children = (
+				0AB0E4096354B99A3CA22D28 /* ChatColumnView.swift */,
+				114971B4FB0567BCBB1C179A /* ComposerView.swift */,
+				E7841BA3B5D84BB3B9E9AA02 /* FrontmostAppTracker.swift */,
+				E1755FFEF8BD6C0691340714 /* HotkeyManager.swift */,
+				EF0725933D4CA0D2FA47327D /* OverlayController.swift */,
+				45DFB9D24201F2767E3FA40E /* OverlayPanel.swift */,
+				2ADDB07FB610CA59864DFE4E /* OverlayState.swift */,
+				A0CC632EB2246BB9DFFC398B /* UtilityWindow.swift */,
+			);
+			path = Overlay;
+			sourceTree = "<group>";
+		};
+		59CD3164602F4EEBA974401B /* AXSpike */ = {
+			isa = PBXGroup;
+			children = (
+				4E05C4042F84E7F7340E0C61 /* main.swift */,
+			);
+			path = AXSpike;
+			sourceTree = "<group>";
+		};
+		5D630E9F1E4B783369803A4B /* Diagnostics */ = {
+			isa = PBXGroup;
+			children = (
+				CC5667992FB5E0D857B2086D /* DiagnosticPanel.swift */,
+				F89DCFA8897578AA5327220E /* RingLog.swift */,
+			);
+			path = Diagnostics;
+			sourceTree = "<group>";
+		};
+		635B3B669374F8979DEFA3CB /* Drivers */ = {
+			isa = PBXGroup;
+			children = (
+				1696600BBF1B09D2E6DF9C4C /* AXAppDriver.swift */,
+				3F6FC9B26323AADD0A6C363A /* ScreenDriver.swift */,
+			);
+			path = Drivers;
+			sourceTree = "<group>";
+		};
+		7370B301BC3824D8E135198C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F2EA89B09E63D9954B6EA5A4 /* Jarvis.app */,
+				7539F416643AFE9D60F6310E /* JarvisAXSpike */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		79C43151B5892EF421791584 /* TextIntel */ = {
+			isa = PBXGroup;
+			children = (
+				2F1CDD0FEE513118D31D28F7 /* Autocorrect.swift */,
+				5F9519AA5AA7ECBDAB12A1A4 /* Ghostwriter.swift */,
+				5A72673AA4222EBA7EFDE149 /* Predictor.swift */,
+			);
+			path = TextIntel;
+			sourceTree = "<group>";
+		};
+		8744575CF9C350619AB4A892 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				EE433D3EA9450DC75F58F765 /* AppSettings.swift */,
+				1F588561BC4F69D39E71AE4A /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		BB5926219D1C87B282AAC541 /* Voice */ = {
+			isa = PBXGroup;
+			children = (
+				4351FEEB8E25710BDAD98ED2 /* ConversationMode.swift */,
+				C4DDB610AA3E69A23BB10A8F /* Dictation.swift */,
+				E3B55DAB3E6E5E8135E869FE /* SpeechOutput.swift */,
+				64EF69E788D48EF816C39352 /* WakeWord.swift */,
+			);
+			path = Voice;
+			sourceTree = "<group>";
+		};
+		BC0DCAC9B7584481D8C65021 = {
+			isa = PBXGroup;
+			children = (
+				146263771AC556A87FAB63A6 /* App */,
+				EBFF6C47A440673BFB3E17FB /* Packages */,
+				DDD76FB8C65422C2BBF62A93 /* Tools */,
+				7370B301BC3824D8E135198C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DDD76FB8C65422C2BBF62A93 /* Tools */ = {
+			isa = PBXGroup;
+			children = (
+				59CD3164602F4EEBA974401B /* AXSpike */,
+			);
+			path = Tools;
+			sourceTree = "<group>";
+		};
+		EBFF6C47A440673BFB3E17FB /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				094B84F27D1382811B2063EC /* JarvisCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		461D90920FCD8CAF83348871 /* Jarvis */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B6D5E915E8E9BDF0BF748745 /* Build configuration list for PBXNativeTarget "Jarvis" */;
+			buildPhases = (
+				E0992BE4761F337F2AC5BF62 /* Sources */,
+				C593366D9BBD0DC5F45EA023 /* Resources */,
+				886D43D159942AB5C149B33B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Jarvis;
+			packageProductDependencies = (
+				81E4D0248D6E71B6C859B037 /* JarvisCore */,
+			);
+			productName = Jarvis;
+			productReference = F2EA89B09E63D9954B6EA5A4 /* Jarvis.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BA31AC72DDF3A2A85E0CC633 /* JarvisAXSpike */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DF6CE07A78CD2B7338EF4DA5 /* Build configuration list for PBXNativeTarget "JarvisAXSpike" */;
+			buildPhases = (
+				0D96C5B04A43E3300132FD38 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JarvisAXSpike;
+			packageProductDependencies = (
+			);
+			productName = JarvisAXSpike;
+			productReference = 7539F416643AFE9D60F6310E /* JarvisAXSpike */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		33E99CF1F5349721FD0BB40B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					461D90920FCD8CAF83348871 = {
+						ProvisioningStyle = Manual;
+					};
+					BA31AC72DDF3A2A85E0CC633 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 5FF39917AC552CB1A0BD9FBA /* Build configuration list for PBXProject "Jarvis" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BC0DCAC9B7584481D8C65021;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				53F28E2A865C4740B7C40803 /* XCLocalSwiftPackageReference "Packages/JarvisCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7370B301BC3824D8E135198C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				461D90920FCD8CAF83348871 /* Jarvis */,
+				BA31AC72DDF3A2A85E0CC633 /* JarvisAXSpike */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C593366D9BBD0DC5F45EA023 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				18CDCC4155A2604BC4D67147 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0D96C5B04A43E3300132FD38 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1E1213E92B37BB4ED4264A8D /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0992BE4761F337F2AC5BF62 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				934BB5EF7F07A8AC49A29098 /* AXAppDriver.swift in Sources */,
+				6BD83A932F5E08F79D8624AE /* AppSettings.swift in Sources */,
+				6276A8AE86774BDFB9AF9219 /* Autocorrect.swift in Sources */,
+				6A69DB31DA33A0F008F02606 /* ChatColumnView.swift in Sources */,
+				6BD695B5D7377BFB38CF3A31 /* ComposerView.swift in Sources */,
+				B2D2773CCED74A0E1DE187BC /* ConversationMode.swift in Sources */,
+				0C99BCA0C0800995C497C3A3 /* DiagnosticPanel.swift in Sources */,
+				570E971253DF6B09AF17CAB5 /* Dictation.swift in Sources */,
+				4A4B794BDD4C7B36742CEE40 /* FrontmostAppTracker.swift in Sources */,
+				F64896882327146D26B5F8E8 /* Ghostwriter.swift in Sources */,
+				670C6F4F51F07C2AB4DF6DC9 /* HotkeyManager.swift in Sources */,
+				526BDF4D6BC5714809B2E937 /* JarvisApp.swift in Sources */,
+				2588395D64C342CDF8A31657 /* OverlayController.swift in Sources */,
+				EB19F5BC50E5B365ABA3A442 /* OverlayPanel.swift in Sources */,
+				B192E4E30E1E8914E1B3A0AD /* OverlayState.swift in Sources */,
+				49570EFEC277EBAE523B02E2 /* PermissionOnboardingView.swift in Sources */,
+				DB97D0E2001A40D117B10CBF /* PermissionStatus.swift in Sources */,
+				34347B9AAA6C355438F9DB21 /* Predictor.swift in Sources */,
+				8C0D40380B4F75D26B0164EC /* RingLog.swift in Sources */,
+				CBEFA2C4FA80F5F663CE31BD /* ScreenDriver.swift in Sources */,
+				DB7800734578396AA72EADAF /* SettingsView.swift in Sources */,
+				A99F55EC37FC632E5515D409 /* SpeechOutput.swift in Sources */,
+				BAD3ACE0D24977B04B675D57 /* Theme.swift in Sources */,
+				17EC97376B91EA12C03BBE1E /* UtilityWindow.swift in Sources */,
+				9089BF9236DE56D2669F673F /* WakeWord.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		06169DA02795A8ED87F6F021 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_REQUIRED = YES;
+				CODE_SIGN_ENTITLEMENTS = App/Jarvis.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = J.A.R.V.I.S;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © Jarvis";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jarvis.app;
+				PRODUCT_NAME = Jarvis;
+				SDKROOT = macosx;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = NO;
+			};
+			name = Debug;
+		};
+		2470C52402AFE49B5BA7289C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jarvis.axspike;
+				PRODUCT_NAME = "jarvis-ax-spike";
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = complete;
+			};
+			name = Debug;
+		};
+		8A75D86FEE135E74011AB6D2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		B7C57FA7A212795541F284C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jarvis.axspike;
+				PRODUCT_NAME = "jarvis-ax-spike";
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = complete;
+			};
+			name = Release;
+		};
+		B81D099211BB3784F907E95C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_REQUIRED = YES;
+				CODE_SIGN_ENTITLEMENTS = App/Jarvis.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_TESTABILITY = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = J.A.R.V.I.S;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © Jarvis";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jarvis.app;
+				PRODUCT_NAME = Jarvis;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		CA2EDC6435E5128E90920A00 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5FF39917AC552CB1A0BD9FBA /* Build configuration list for PBXProject "Jarvis" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8A75D86FEE135E74011AB6D2 /* Debug */,
+				CA2EDC6435E5128E90920A00 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B6D5E915E8E9BDF0BF748745 /* Build configuration list for PBXNativeTarget "Jarvis" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				06169DA02795A8ED87F6F021 /* Debug */,
+				B81D099211BB3784F907E95C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DF6CE07A78CD2B7338EF4DA5 /* Build configuration list for PBXNativeTarget "JarvisAXSpike" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2470C52402AFE49B5BA7289C /* Debug */,
+				B7C57FA7A212795541F284C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		53F28E2A865C4740B7C40803 /* XCLocalSwiftPackageReference "Packages/JarvisCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/JarvisCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		81E4D0248D6E71B6C859B037 /* JarvisCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = JarvisCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 33E99CF1F5349721FD0BB40B /* Project object */;
+}

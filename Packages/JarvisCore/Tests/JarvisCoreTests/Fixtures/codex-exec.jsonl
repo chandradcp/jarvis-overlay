@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"thr_abc"}
+{"type":"item.started","item":{"id":"item_1","type":"command_execution","command":"echo hello"}}
+{"type":"item.completed","item":{"id":"item_1","type":"command_execution","command":"echo hello","aggregated_output":"hello"}}
+{"type":"item.completed","item":{"id":"item_2","type":"agent_message","text":"Created hello.swift"}}
+{"type":"turn.completed","usage":{"input_tokens":10,"output_tokens":20}}
+{"type":"error","message":"ignored unknown sibling"}

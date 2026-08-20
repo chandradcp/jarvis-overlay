@@ -1,0 +1,2 @@
+{"model":"glm-5.2:cloud","message":{"role":"assistant","content":"","thinking":"need a tool","tool_calls":[{"function":{"name":"harness_list","arguments":{}}}]},"done":false}
+{"model":"glm-5.2:cloud","message":{"role":"assistant","content":"ok","thinking":""},"done":true}
